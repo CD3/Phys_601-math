@@ -1,0 +1,27 @@
+[build-system]
+build-backend = "uv_build"
+requires = [ "uv-build>=0.9.3,<0.10" ]
+
+[project]
+name = "phys-601-math"
+version = "0.1.0"
+description = "Math module patches for Phys 601"
+readme = "README.md"
+authors = [
+  { name = "C.D. Clark III", email = "cdclark@fhsu.edu" },
+]
+requires-python = ">=3.10"
+classifiers = [
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+]
+dependencies = [  ]
+
+[dependency-groups]
+dev = [
+  "pytest>=9.0.1",
+]
